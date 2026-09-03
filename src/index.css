@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ruiru Mabati Factory — modern roofing brand design system.
+   All colors MUST be HSL. */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 12%;
+
+    /* Brand red (RMF) */
+    --primary: 0 85% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 0 90% 62%;
+
+    /* Brand cyan/teal (store hero background) */
+    --secondary: 174 72% 60%;
+    --secondary-foreground: 220 30% 12%;
+
+    /* Brand discount badge brown/olive */
+    --badge: 60 25% 28%;
+    --badge-foreground: 0 0% 100%;
+
+    --muted: 210 25% 96%;
+    --muted-foreground: 220 10% 42%;
+
+    /* WhatsApp green */
+    --accent: 142 70% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 90%;
+    --input: 220 15% 90%;
+    --ring: 0 78% 50%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(174 75% 62%) 0%, hsl(180 78% 65%) 50%, hsl(160 60% 70%) 100%);
+    --gradient-brand: linear-gradient(135deg, hsl(0 85% 55%) 0%, hsl(8 88% 58%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 30% 98%) 100%);
+    --gradient-cta: linear-gradient(135deg, hsl(142 70% 42%) 0%, hsl(160 75% 45%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 2px 12px -4px hsl(220 30% 20% / 0.08);
+    --shadow-card: 0 8px 28px -12px hsl(220 30% 20% / 0.18);
+    --shadow-glow: 0 12px 40px -10px hsl(0 78% 50% / 0.45);
+    --shadow-float: 0 14px 36px -8px hsl(142 70% 35% / 0.5);
+
+    /* Motion */
+    --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: all 0.3s var(--ease-smooth);
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 210 40% 98%;
+    --card: 220 25% 11%;
+    --card-foreground: 210 40% 98%;
+    --popover: 220 25% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 0 80% 58%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 174 60% 40%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 20% 16%;
+    --muted-foreground: 215 15% 68%;
+    --accent: 142 65% 45%;
+    --accent-foreground: 0 0% 100%;
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 0 80% 58%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4 { @apply font-bold tracking-tight; }
+}
+
+@layer utilities {
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-brand { background: var(--gradient-brand); }
+  .bg-gradient-card { background: var(--gradient-card); }
+  .bg-gradient-cta { background: var(--gradient-cta); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .shadow-float { box-shadow: var(--shadow-float); }
+  .transition-base { transition: var(--transition-base); }
+}
+
+@keyframes float-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 hsl(142 70% 45% / 0.55); }
+  70% { box-shadow: 0 0 0 18px hsl(142 70% 45% / 0); }
+  100% { box-shadow: 0 0 0 0 hsl(142 70% 45% / 0); }
+}
+.animate-float-bob { animation: float-bob 3s ease-in-out infinite; }
+.animate-pulse-ring { animation: pulse-ring 2s ease-out infinite; }

@@ -1,0 +1,167 @@
+export interface Product {
+  id: string;
+  name: string;
+  price: number;
+  image: string;
+  badge?: string;
+  category: string;
+  description: string;
+  sizes?: string[];
+  sku?: string;
+}
+
+export const products: Product[] = [
+  {
+    id: "star-tile-charcoal-g30",
+    name: "Star Tile Charcoal Grey Gloss 30 Gauge 1Meter",
+    price: 620,
+    image: "https://static.wixstatic.com/media/e26807_1022c82c8c2e476e8a6580ea8580d766~mv2.webp/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_1022c82c8c2e476e8a6580ea8580d766~mv2.webp",
+    category: "Roofing Sheets",
+    sku: "ST CGG G30",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Enhance your roofing with the modern and stylish Star Tile Charcoal Grey Gloss Gauge 30 roofing sheet, designed to deliver a premium tile-like finish combined with the strength of metal roofing sheets. This high-quality roofing sheet is ideal for homeowners and developers looking for durability, elegance, and long-lasting performance.",
+  },
+  {
+    id: "binding-wire-25kgs",
+    name: "Binding Wire 1Roll (25Kgs)",
+    price: 4800,
+    image: "https://static.wixstatic.com/media/e26807_3b2be9b39015419db34359fa89326ac1~mv2.webp/v1/fill/w_660,h_660,al_c,lg_1,q_85,enc_avif,quality_auto/e26807_3b2be9b39015419db34359fa89326ac1~mv2.webp",
+    category: "Construction Materials",
+    description: "High-quality 25Kg binding wire roll, perfect for tying steel reinforcement bars and general construction binding work. Strong, flexible and corrosion resistant.",
+  },
+  {
+    id: "chainlinks-1roll",
+    name: "Chainlinks 1Roll",
+    price: 2500,
+    image: "https://static.wixstatic.com/media/e26807_dbb86e5546d343a8afa55d239c8f05f4~mv2.jpg/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_dbb86e5546d343a8afa55d239c8f05f4~mv2.jpg",
+    category: "Fencing",
+    description: "Galvanized chainlink fencing roll — durable, weather-resistant and perfect for residential and commercial perimeter fencing.",
+  },
+  {
+    id: "ordinary-nails-1kg",
+    name: "Ordinary Nails 1Kg",
+    price: 95,
+    image: "https://static.wixstatic.com/media/e26807_ca79b28ea8b144b6a0f9973a292d1799~mv2.webp/v1/fill/w_660,h_660,al_c,lg_1,q_85,enc_avif,quality_auto/e26807_ca79b28ea8b144b6a0f9973a292d1799~mv2.webp",
+    badge: "Best Deals",
+    category: "Hardware",
+    description: "Standard ordinary nails (1Kg pack) for general-purpose woodwork and construction.",
+  },
+  {
+    id: "roofing-nails-1kg",
+    name: "Roofing Nails 1Kg",
+    price: 180,
+    image: "https://static.wixstatic.com/media/e26807_5fbf45733241489caa769dbdb582a655~mv2.webp",
+    category: "Hardware",
+    description: "Premium roofing nails with rubber washers — designed for secure fixing of mabati roofing sheets and to prevent leaks.",
+  },
+  {
+    id: "box-profile-914-brick-red-g30",
+    name: "Box Profile 914 Brick Red Gloss Gauge 30 1Meter",
+    price: 480,
+    image: "https://static.wixstatic.com/media/e26807_7b0f0eb8170f4339a39c2288613f9434~mv2.jpg/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_7b0f0eb8170f4339a39c2288613f9434~mv2.jpg",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Box Profile 914 Brick Red Gloss roofing sheet (Gauge 30) — strong, lightweight and weather-resistant with a vibrant gloss finish.",
+  },
+  {
+    id: "box-profile-914-tile-red-g30",
+    name: "Box Profile 914 Tile Red Gloss Gauge 30 1Meter",
+    price: 480,
+    image: "https://static.wixstatic.com/media/e26807_6b86786c75964a0e8dee4ccd92425353~mv2.jpg/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_6b86786c75964a0e8dee4ccd92425353~mv2.jpg",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Box Profile 914 Tile Red Gloss (Gauge 30) — modern profile combining strength with a beautiful glossy red finish.",
+  },
+  {
+    id: "box-profile-914-charcoal-g28",
+    name: "Box Profile 914 Charcoal Grey Gloss G28 1Meter",
+    price: 480,
+    image: "https://static.wixstatic.com/media/e26807_f3eecb7ff64449cbb652f6efa8957ebc~mv2.webp/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_f3eecb7ff64449cbb652f6efa8957ebc~mv2.webp",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Heavy-duty Box Profile 914 Charcoal Grey Gloss (Gauge 28) — thicker gauge for premium long-lasting performance.",
+  },
+  {
+    id: "box-profile-914-tile-red-g30-discount",
+    name: "Box Profile 914 Tile-Red Gloss G30 1Meter",
+    price: 350,
+    image: "https://static.wixstatic.com/media/e26807_342ceb55b39b40a79a83375ac6fe8239~mv2.webp/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_342ceb55b39b40a79a83375ac6fe8239~mv2.webp",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Affordable Box Profile 914 Tile-Red Gloss (Gauge 30) — great value roofing sheet with reliable performance.",
+  },
+  {
+    id: "box-profile-matte-green-g30",
+    name: "Box Profile Matte Green G30 3Meters",
+    price: 1050,
+    image: "https://static.wixstatic.com/media/e26807_67e2b5e815a64945b619de3482d227be~mv2.webp/v1/fill/w_748,h_819,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_67e2b5e815a64945b619de3482d227be~mv2.webp",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Box Profile Matte Green (Gauge 30) 3-meter sheet — sleek matte finish that resists glare and complements modern architecture.",
+  },
+  {
+    id: "box-profile-gloss-charcoal-g28",
+    name: "Box Profile Gloss Charcoal Grey G28 1Meter",
+    price: 420,
+    image: "https://static.wixstatic.com/media/e26807_1646ae44934140fea31aaaf92476aa9e~mv2.webp/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_1646ae44934140fea31aaaf92476aa9e~mv2.webp",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Box Profile Gloss Charcoal Grey (Gauge 28) — heavy-duty gauge with a stylish glossy finish.",
+  },
+  {
+    id: "box-profile-matte-charcoal-g30-3m",
+    name: "Box Profile Matte Charcoal Grey G30 3Meters",
+    price: 1440,
+    image: "https://static.wixstatic.com/media/e26807_1b2db9c9dab14bb799942baffb7ff445~mv2.jpeg/v1/fill/w_749,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_1b2db9c9dab14bb799942baffb7ff445~mv2.jpeg",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Box Profile Matte Charcoal Grey (Gauge 30) 3-meter sheet — premium matte coating for a refined modern roof.",
+  },
+  {
+    id: "box-profile-matte-charcoal-g28-1m",
+    name: "Box Profile Matte Charcoal Grey G28 1Meter",
+    price: 520,
+    image: "https://static.wixstatic.com/media/e26807_d216ed15f0c747b584e8610145eba8aa~mv2.jpeg/v1/fill/w_749,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_d216ed15f0c747b584e8610145eba8aa~mv2.jpeg",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["1Meter", "2Meters", "2.5Meters", "3Meters"],
+    description: "Heavy gauge (G28) Box Profile Matte Charcoal Grey — strong, modern and built to last.",
+  },
+  {
+    id: "versatile-matte-charcoal-g28-3m",
+    name: "Versatile Matte Charcoal Grey G28 3Meters",
+    price: 1860,
+    image: "https://static.wixstatic.com/media/e26807_d1eb208bd0e8485185d3bc7265b536ab~mv2.jpg/v1/fill/w_748,h_957,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_d1eb208bd0e8485185d3bc7265b536ab~mv2.jpg",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["2Meters", "2.5Meters", "3Meters"],
+    description: "Versatile Matte Charcoal Grey (Gauge 28) 3-meter — premium versatile profile for modern homes.",
+  },
+  {
+    id: "versatile-matte-charcoal-g30-3m",
+    name: "Versatile Matte Charcoal Grey G30 3Meters",
+    price: 1740,
+    image: "https://static.wixstatic.com/media/e26807_94669c16eb524926b76176263f84c4d0~mv2.jpg/v1/fill/w_749,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_94669c16eb524926b76176263f84c4d0~mv2.jpg",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["2Meters", "2.5Meters", "3Meters"],
+    description: "Versatile Matte Charcoal Grey (Gauge 30) 3-meter sheet — sleek matte finish ideal for contemporary homes.",
+  },
+  {
+    id: "versatile-matte-charcoal-g28-2-5m",
+    name: "Versatile Matte Charcoal Grey G28 2.5Meters",
+    price: 1550,
+    image: "https://static.wixstatic.com/media/e26807_d64de1f3c7f84310866907ad2dc9674b~mv2.jpg/v1/fill/w_749,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e26807_d64de1f3c7f84310866907ad2dc9674b~mv2.jpg",
+    badge: "5% Discount",
+    category: "Roofing Sheets",
+    sizes: ["2Meters", "2.5Meters", "3Meters"],
+    description: "Versatile Matte Charcoal Grey (Gauge 28) 2.5-meter sheet — heavy gauge with refined matte styling.",
+  },
+];
+
+export const getProduct = (id: string) => products.find((p) => p.id === id);
